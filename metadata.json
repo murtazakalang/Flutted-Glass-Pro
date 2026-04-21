@@ -1,0 +1,6 @@
+{
+  "name": "FluteCut: Glass Optimizer",
+  "description": "An optimized cutting calculator for fluted glass, supporting inches (with soot) and mm, maintaining vertical groove orientation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
